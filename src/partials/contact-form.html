@@ -1,0 +1,30 @@
+<form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+  <input type="hidden" name="form-name" value="contact">
+  <p class="sr-only"><label>Leave blank <input name="company" tabindex="-1" autocomplete="off"></label></p>
+  <div class="form__row">
+    <label>Name<input name="name" autocomplete="name" required></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+  </div>
+  <div class="form__row">
+    <label>Email<input name="email" type="email" autocomplete="email"></label>
+    <label>ZIP Code<input name="zip" class="js-contact-zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"></label>
+  </div>
+  <label>Type of damage
+    <select name="damage">
+      <option>Water damage</option>
+      <option>Fire / smoke damage</option>
+      <option>Mold</option>
+      <option>Storm damage</option>
+      <option>Other / not sure</option>
+    </select>
+  </label>
+  <label>Residential or commercial?
+    <select name="property">
+      <option>Residential</option>
+      <option>Commercial</option>
+    </select>
+  </label>
+  <label>How can we help?<textarea name="message" rows="4"></textarea></label>
+  <button class="btn btn--red" type="submit">Send Request</button>
+  <p class="form__note">For active leaks, flooding or fire damage, call <a href="tel:+12629457568">(262) 945-7568</a> so we can respond right away.</p>
+</form>
