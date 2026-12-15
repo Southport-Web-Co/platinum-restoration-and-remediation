@@ -2,6 +2,10 @@
 
 Website for Myles's restoration and remediation business. Plain HTML, CSS and JavaScript, no build step.
 
+- Domain: https://platinumrestorationwi.com
+- Phone: (262) 945-7568
+- Service area: Southeast Wisconsin & Northeast Illinois
+
 - `index.html`: home page
 - `css/styles.css`: styles
 - `js/script.js`: mobile nav, tabs, ZIP → contact form
@@ -14,8 +18,7 @@ For legal reasons, use **licensed stock photos only**: no images taken from othe
 
 ## Placeholders still to fill in
 
-- Phone number: `(000) 000-0000` / `tel:+10000000000`
-- Email, service area, city/region (title, meta, footer)
+- Email (footer)
 - Logo (current mark is a temporary SVG)
 - Real customer reviews (the reviews section is a placeholder; don't publish made-up reviews)
-- Domain, `robots.txt`, `sitemap.xml`, favicon, OG image
+- Favicon and OG image
