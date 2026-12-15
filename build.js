@@ -102,7 +102,7 @@ function renderFaq(faqs, title) {
     )
     .join('\n');
   return `<section class="section faq" id="faq" aria-labelledby="faq-title">
-  <div class="container container--narrow">
+  <div class="container narrow">
     <h2 id="faq-title">${esc(title || 'Questions people ask us')}</h2>
     <div class="faq__list">
 ${items}
@@ -182,6 +182,11 @@ const BANNED_MARKUP = [
   ['class="chips', 'pills'],
   ['class="pulse', 'status dot'],
   ['class="trust', 'stat strip'],
+  ['btn--line', 'outline (ghost) button'],
+  ['btn--ghost', 'outline (ghost) button'],
+  ['nav-toggle', 'hidden hamburger navigation'],
+  ['>Read more<', 'non-descriptive link text'],
+  ['>Learn more<', 'non-descriptive link text'],
 ];
 const BANNED_PHRASES = [
   'peace of mind', 'what matters most', 'you can count on', 'rest easy', 'no surprises',
@@ -213,6 +218,8 @@ function lint(file, html) {
     const caps = words.slice(1).filter((w) => /^[A-Z][a-z]/.test(w) && w.length > 3 && !PROPER.has(w.replace(/[^A-Za-z]/g, '')));
     if (caps.length >= 2) problems.push(`Title Case heading (use sentence case): "${words.join(' ')}"`);
   }
+  const bigHeads = [...html.matchAll(/<h[12][^>]*>([\s\S]*?)<\/h[12]>/g)].filter((m) => m[1].includes('?'));
+  if (bigHeads.length > 1) problems.push(`${bigHeads.length} question headlines (max 1 per page): vary the headline pattern`);
   return problems.map((p) => `  ✗ ${file}: ${p}`);
 }
 
@@ -283,6 +290,9 @@ function build() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`
   );
 
+  const css = fs.readFileSync(path.join(SRC, 'css', 'styles.css'), 'utf8');
+  if (/gradient\(/.test(css)) lintErrors.push('  ✗ styles.css: gradient (no gradient overlays or gradient fills)');
+  if (/font-family:[^;]*\b(Inter|Roboto|Arial)\b(?!\s*Narrow)/.test(css)) lintErrors.push('  ✗ styles.css: default AI font (Inter/Roboto/Arial)');
   if (lintErrors.length) {
     console.error(`\nBuild failed: ${lintErrors.length} pattern(s) that make the site look AI-generated (see CLAUDE.md):`);
     console.error(lintErrors.join('\n'));

@@ -38,11 +38,21 @@ Never use:
 - pills/chips, status dots, pulsing dots
 - coloured accent bars on cards
 - hover-lift on cards, fade-in-on-scroll, decorative animation
+- gradients of any kind, and text laid over photos (no dark overlay heroes)
+- outline ("ghost") buttons; use solid, bordered buttons
+- hidden navigation (hamburger menus); the nav row stays visible on every screen size
+- grey body text; body text stays near-black, grey only for small print
+- "Read more" / "Learn more" links; link text says where it goes
+- more than one question headline per page
+- stock photos as backgrounds or decoration; use few photos, boxed, beside text
 - 01/02/03 markers (numbers only for a real sequence of steps)
 - the same centred eyebrow → heading → grey intro → grid pattern in every section
 
 Do instead:
-- vary section layouts: text beside a photo, ruled lists, full-width bands, left-aligned headings
+- header like a business card: logo left, phone number large as text on the right, nav row below
+- vary section layouts and lengths: text beside a photo, ruled lists, boxed asides, left-aligned headings
+- real proof over styling: owner name and photo, license and certificate numbers, real reviews (once Myles confirms)
+- see docs/DESIGN-AUDIT.md (Round 2) for the reasoning and sources
 - let what matters most be bigger (water damage leads; the other services follow)
 - plain text for credentials
 
