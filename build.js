@@ -91,7 +91,7 @@ function include(html, depth = 0) {
   );
 }
 
-function renderFaq(faqs) {
+function renderFaq(faqs, title) {
   if (!faqs || !faqs.length) return '';
   const items = faqs
     .map(
@@ -103,10 +103,7 @@ function renderFaq(faqs) {
     .join('\n');
   return `<section class="section faq" id="faq" aria-labelledby="faq-title">
   <div class="container container--narrow">
-    <div class="section__head">
-      <p class="eyebrow eyebrow--dark">FAQ</p>
-      <h2 id="faq-title">Frequently Asked Questions</h2>
-    </div>
+    <h2 id="faq-title">${esc(title || 'Questions people ask us')}</h2>
     <div class="faq__list">
 ${items}
     </div>
@@ -168,6 +165,57 @@ function markActive(html, p) {
   );
 }
 
+/*
+ * Lint: fail the build if the site picks up patterns that make it look
+ * AI-generated. Rules are explained in CLAUDE.md.
+ */
+const BANNED_MARKUP = [
+  ['&middot;', 'middle-dot separator'],
+  ['·', 'middle-dot separator'],
+  ['&rarr;', 'arrow in link text'],
+  ['→', 'arrow in link text'],
+  ['&mdash;', 'em dash'],
+  ['—', 'em dash'],
+  ['&ndash;', 'en dash'],
+  ['–', 'en dash'],
+  ['class="eyebrow', 'eyebrow label'],
+  ['class="chips', 'pills'],
+  ['class="pulse', 'status dot'],
+  ['class="trust', 'stat strip'],
+];
+const BANNED_PHRASES = [
+  'peace of mind', 'what matters most', 'you can count on', 'rest easy', 'no surprises',
+  'seamless', 'hassle-free', 'top-notch', 'state-of-the-art', 'cutting-edge', 'look no further',
+  'delve', 'elevate', 'unparalleled', 'tailored', 'comprehensive', 'robust', "we've got you covered",
+];
+// Words allowed to be capitalised inside a sentence-case heading.
+const PROPER = new Set(
+  ('Platinum Restoration Remediation IICRC Wisconsin Illinois Southeast Northeast Kenosha Racine Milwaukee ' +
+    'Waukesha Walworth Lake McHenry County Counties Myles EPA Google I FAQ IL WI').split(' ')
+);
+
+function lint(file, html) {
+  const problems = [];
+  for (const [needle, why] of BANNED_MARKUP) {
+    if (html.includes(needle)) problems.push(`${why}: "${needle}"`);
+  }
+  const text = html
+    .replace(/<script[\s\S]*?<\/script>/g, ' ')
+    .replace(/<style[\s\S]*?<\/style>/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#39;|&rsquo;/g, "'")
+    .replace(/&amp;/g, '&')
+    .toLowerCase();
+  for (const p of BANNED_PHRASES) if (text.includes(p)) problems.push(`banned phrase: "${p}"`);
+
+  for (const m of html.matchAll(/<h[1-4][^>]*>([\s\S]*?)<\/h[1-4]>/g)) {
+    const words = m[1].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').split(/\s+/).filter(Boolean);
+    const caps = words.slice(1).filter((w) => /^[A-Z][a-z]/.test(w) && w.length > 3 && !PROPER.has(w.replace(/[^A-Za-z]/g, '')));
+    if (caps.length >= 2) problems.push(`Title Case heading (use sentence case): "${words.join(' ')}"`);
+  }
+  return problems.map((p) => `  ✗ ${file}: ${p}`);
+}
+
 function copyDir(from, to) {
   fs.mkdirSync(to, { recursive: true });
   for (const entry of fs.readdirSync(from, { withFileTypes: true })) {
@@ -185,6 +233,7 @@ function build() {
   const layout = include(fs.readFileSync(path.join(SRC, 'layout.html'), 'utf8'));
   const pages = readPages();
   const today = new Date().toISOString().slice(0, 10);
+  const lintErrors = [];
 
   for (const { file, meta, body } of pages) {
     for (const key of ['title', 'description', 'path']) {
@@ -194,7 +243,7 @@ function build() {
     if (meta.description.length > 160) console.warn(`  ! ${file}: description is ${meta.description.length} chars (aim for ≤ 155)`);
 
     const url = `${SITE.url}${meta.path}`;
-    const content = include(body).replace('<!-- @faq -->', renderFaq(meta.faqs));
+    const content = include(body).replace('<!-- @faq -->', renderFaq(meta.faqs, meta.faqTitle));
     const preload = meta.preload ? `<link rel="preload" as="image" href="${meta.preload}" fetchpriority="high">` : '';
 
     let html = layout
@@ -209,6 +258,7 @@ function build() {
       .replace('{{breadcrumb}}', breadcrumbHtml(meta))
       .replace('{{content}}', content);
     html = markActive(html, meta.path);
+    lintErrors.push(...lint(file, html));
 
     const outFile = meta.outFile
       ? path.join(OUT, meta.outFile)
@@ -233,6 +283,11 @@ function build() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`
   );
 
+  if (lintErrors.length) {
+    console.error(`\nBuild failed: ${lintErrors.length} pattern(s) that make the site look AI-generated (see CLAUDE.md):`);
+    console.error(lintErrors.join('\n'));
+    process.exit(1);
+  }
   console.log(`Built ${pages.length} pages → dist/`);
 }
 

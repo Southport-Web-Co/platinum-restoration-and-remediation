@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platinum Restoration brand options</title>
+<meta name="claude:search" content="Four brand directions for a water, fire and mold restoration company, shown side by side, with the chosen navy and red option marked. Each has a logo, colour palette, font pairing and a mocked-up homepage hero with a photo and call button. Used to pick a visual identity, like a brand presentation or style board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Work+Sans:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#16181b;font:16px/1.55 system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+
+.intro{padding:48px 0 32px;border-bottom:1px solid #e4e6e8}
+.intro h1{margin:0 0 10px;font:800 clamp(30px,4.5vw,46px)/1.05 Archivo,sans-serif;letter-spacing:-.01em}
+.intro p{margin:0;max-width:66ch;color:#4a5058;font-size:17px}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.jump a{padding:10px 16px;border:1px solid #cfd3d8;border-radius:4px;color:#16181b;text-decoration:none;font-weight:600}
+.jump a:hover{border-color:#16181b}
+
+.dir{padding:56px 0 64px}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin-bottom:28px}
+.head h2{margin:0;font-size:30px;line-height:1.1}
+.head p{margin:0;max-width:62ch;font-size:16px;opacity:.85}
+
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px;align-items:start}
+.kit{display:grid;gap:18px}
+.panel{padding:22px;border-radius:6px}
+.panel h3{margin:0 0 12px;font:600 14px/1.2 system-ui,sans-serif;opacity:.7}
+.logos{display:grid;gap:10px}
+.logo{display:flex;align-items:center;gap:12px;padding:18px;border-radius:4px}
+.logo svg{flex:none;width:52px;height:52px}
+.word{line-height:1}
+.word b{display:block}
+.word span{display:block;margin-top:4px}
+
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sw{border-radius:4px;overflow:hidden;border:1px solid rgba(0,0,0,.08);background:#fff;color:#16181b}
+.sw i{display:block;height:58px}
+.sw span{display:block;padding:6px 8px;font:500 13px/1.3 system-ui,sans-serif}
+.sw small{display:block;opacity:.65;font-size:13px}
+.type p{margin:0}
+.type .big{margin-bottom:6px}
+
+/* mock homepage */
+.mock{border-radius:8px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px}
+.bar .logo{padding:0;background:none}
+.bar .logo svg{width:36px;height:36px}
+.bar nav{display:flex;gap:16px;font-size:14px}
+.call{padding:9px 14px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap;text-decoration:none}
+.hero{position:relative;min-height:340px;display:flex;align-items:flex-end}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .copy{position:relative;padding:34px 28px;max-width:560px}
+.hero h4{margin:0 0 12px}
+.hero p{margin:0 0 18px;font-size:16px}
+.btn{display:inline-block;padding:13px 20px;border-radius:4px;font-weight:700;text-decoration:none}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
+.svc a{padding:16px 18px;text-decoration:none;font-weight:600;font-size:15px}
+.note{margin:14px 0 0;font-size:13px;opacity:.7}
+
+/* ---------- A: Graphite & cobalt ---------- */
+.a{background:#1d2125;color:#e9ecef}
+.a .head h2{font-family:Archivo,sans-serif;font-weight:800;color:#fff}
+.a .panel{background:#272c31}
+.a .word b{font:800 24px Archivo,sans-serif;color:#fff;letter-spacing:.02em}
+.a .word span{font:500 13px Archivo,sans-serif;color:#aab2bb}
+.a .l1{background:#fff}.a .l1 .word b{color:#1d2125}.a .l1 .word span{color:#5c656e}
+.a .l2{background:#1d2125;border:1px solid #3a4148}
+.a .type .big{font:800 34px/1.05 Archivo,sans-serif;color:#fff}
+.a .type p{font-family:Archivo,sans-serif;color:#c5ccd3}
+.a .bar{background:#fff;color:#1d2125;font-family:Archivo,sans-serif}
+.a .bar .word b{color:#1d2125;font-size:18px}.a .bar .word span{color:#5c656e;font-size:12px}
+.a .call{background:#1e50e6;color:#fff}
+.a .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(29,33,37,.95) 15%,rgba(29,33,37,.35))}
+.a .hero .copy{z-index:1;font-family:Archivo,sans-serif}
+.a .hero h4{font:800 clamp(28px,3.6vw,42px)/1.05 Archivo,sans-serif;color:#fff}
+.a .hero p{color:#d5dbe0}
+.a .btn{background:#1e50e6;color:#fff}
+.a .svc{background:#c6cbd1}
+.a .svc a{color:#1d2125;font-family:Archivo,sans-serif;border-right:1px solid #aeb4bb}
+.a .svc a:first-child{background:#1e50e6;color:#fff}
+
+/* ---------- B: Response red ---------- */
+.b{background:#fff;color:#141414}
+.b .head h2{font:700 34px Barlow Condensed,sans-serif}
+.b .panel{background:#f2efeb}
+.b .word b{font:700 30px Barlow Condensed,sans-serif;color:#141414}
+.b .word span{font:500 13px Barlow,sans-serif;color:#555}
+.b .l1{background:#fff;border:1px solid #e2ddd7}
+.b .l2{background:#c4251c}.b .l2 .word b,.b .l2 .word span{color:#fff}
+.b .type .big{font:700 40px/1 Barlow Condensed,sans-serif}
+.b .type p{font-family:Barlow,sans-serif;color:#333}
+.b .bar{background:#c4251c;color:#fff;font-family:Barlow,sans-serif}
+.b .bar .word b{color:#fff;font-size:24px}.b .bar .word span{color:#ffd9d6;font-size:12px}
+.b .call{background:#fff;color:#c4251c}
+.b .hero{min-height:360px;align-items:stretch}
+.b .hero img{position:absolute;left:44%;width:56%}
+.b .hero .copy{background:#fff;width:52%;max-width:none;padding:34px 28px;display:flex;flex-direction:column;justify-content:center;font-family:Barlow,sans-serif}
+.b .hero h4{font:700 clamp(34px,4.4vw,52px)/.98 Barlow Condensed,sans-serif;color:#141414}
+.b .hero p{color:#444}
+.b .btn{background:#c4251c;color:#fff}
+.b .svc{background:#141414}
+.b .svc a{color:#fff;font-family:Barlow Condensed,sans-serif;font-size:19px;font-weight:600;border-right:1px solid #333}
+
+/* ---------- C: Caution yellow ---------- */
+.c{background:#ffcd00;color:#121212}
+.c .head h2{font:800 32px Work Sans,sans-serif}
+.c .panel{background:#fff}
+.c .word b{font:800 24px Work Sans,sans-serif;color:#121212}
+.c .word span{font:500 13px Work Sans,sans-serif;color:#444}
+.c .l1{background:#fff;border:2px solid #121212}
+.c .l2{background:#121212}.c .l2 .word b{color:#ffcd00}.c .l2 .word span{color:#ddd}
+.c .type .big{font:800 34px/1.05 Work Sans,sans-serif}
+.c .type p{font-family:Work Sans,sans-serif}
+.c .bar{background:#121212;color:#fff;font-family:Work Sans,sans-serif}
+.c .bar .word b{color:#ffcd00;font-size:18px}.c .bar .word span{color:#ccc;font-size:12px}
+.c .call{background:#ffcd00;color:#121212}
+.c .hero{background:#121212}
+.c .hero img{opacity:.55}
+.c .hero .copy{font-family:Work Sans,sans-serif}
+.c .hero h4{font:800 clamp(28px,3.6vw,42px)/1.05 Work Sans,sans-serif;color:#fff}
+.c .hero p{color:#eee}
+.c .btn{background:#ffcd00;color:#121212}
+.c .svc{background:#fff}
+.c .svc a{color:#121212;font-family:Work Sans,sans-serif;border-right:2px solid #121212;border-top:2px solid #121212}
+
+/* ---------- D: Navy & brick ---------- */
+.d{background:#0f2c3a;color:#e6edf1}
+.d .head h2{font:700 34px Barlow Condensed,sans-serif;color:#fff}
+.d .head .tag{display:inline-block;padding:4px 10px;border-radius:3px;background:#b8342a;color:#fff;font:600 14px Barlow,sans-serif}
+.d .panel{background:#163a4b}
+.d .word b{font:700 30px Barlow Condensed,sans-serif;color:#0f2c3a}
+.d .word span{font:500 13px Barlow,sans-serif;color:#51626d}
+.d .l1{background:#fff}
+.d .l2{background:#0f2c3a;border:1px solid #2c5164}.d .l2 .word b{color:#fff}.d .l2 .word span{color:#b9c8d1}
+.d .type .big{font:700 40px/1 Barlow Condensed,sans-serif;color:#fff}
+.d .type p{font-family:Barlow,sans-serif;color:#cbd7de}
+.d .compare{margin:0;padding:0;list-style:none;font:15px/1.5 Barlow,sans-serif;color:#cbd7de}
+.d .compare li{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.d .compare i{flex:none;width:44px;height:22px;border-radius:3px}
+.d .bar{background:#0f2c3a;color:#fff;font-family:Barlow,sans-serif}
+.d .bar .word b{color:#fff;font-size:24px}.d .bar .word span{color:#b9c8d1;font-size:12px}
+.d .call{background:#b8342a;color:#fff}
+.d .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,44,58,.95) 35%,rgba(15,44,58,.45))}
+.d .hero .copy{z-index:1;font-family:Barlow,sans-serif}
+.d .hero h4{font:700 clamp(34px,4.4vw,52px)/.98 Barlow Condensed,sans-serif;color:#fff}
+.d .hero p{color:#dbe4ea}
+.d .btn{background:#b8342a;color:#fff}
+.d .svc{background:#fff}
+.d .svc a{color:#0f2c3a;font-family:Barlow Condensed,sans-serif;font-size:19px;font-weight:600;border-right:1px solid #dde3e7}
+.d .svc a:first-child{background:#b8342a;color:#fff}
+
+.pick{padding:44px 0 60px;background:#f4f5f6}
+.pick h2{margin:0 0 8px;font:800 28px Archivo,sans-serif}
+.pick p{margin:0 0 6px;max-width:70ch;color:#3d434a}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .bar nav{display:none}
+}
+@media(max-width:600px){
+  .swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .b .hero{flex-direction:column}
+  .b .hero img{position:static;width:100%;height:200px}
+  .b .hero .copy{width:100%}
+  .call{display:none}
+}
+</style>
+</head>
+<body>
+
+<section class="intro">
+  <div class="wrap">
+    <h1>Platinum Restoration: brand options</h1>
+    <p>Each option has a logo, colours and fonts, shown on the top of the homepage. None of them borrow from Platinum Tile &amp; Stone. Option D, the adjusted navy and red, is the one chosen for the site.</p>
+    <div class="jump">
+      <a href="#graphite">A. Graphite &amp; cobalt</a>
+      <a href="#red">B. Response red</a>
+      <a href="#yellow">C. Caution yellow</a>
+      <a href="#navy">D. Navy &amp; brick red (chosen)</a>
+    </div>
+  </div>
+</section>
+
+<!-- A -->
+<section class="dir a" id="graphite">
+  <div class="wrap">
+    <div class="head">
+      <h2>A. Graphite &amp; cobalt</h2>
+      <p>Plays on the name: platinum, steel and clean water. Calm and serious, closest to an insurance-friendly, commercial look.</p>
+    </div>
+    <div class="grid">
+      <div class="kit">
+        <div class="panel">
+          <h3>Logo</h3>
+          <div class="logos">
+            <div class="logo l1">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="6" fill="#1d2125"/><path d="M17 11h11a9 9 0 0 1 0 18h-5v12h-6z" fill="#fff"/><path d="M23 17v6h5a3 3 0 0 0 0-6z" fill="#1d2125"/><path d="M8 41c4-3 7-3 11 0s7 3 11 0 7-3 11 0" fill="none" stroke="#1e50e6" stroke-width="3.2" stroke-linecap="round"/></svg>
+              <div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div>
+            </div>
+            <div class="logo l2">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="6" fill="#fff"/><path d="M17 11h11a9 9 0 0 1 0 18h-5v12h-6z" fill="#1d2125"/><path d="M23 17v6h5a3 3 0 0 0 0-6z" fill="#fff"/><path d="M8 41c4-3 7-3 11 0s7 3 11 0 7-3 11 0" fill="none" stroke="#1e50e6" stroke-width="3.2" stroke-linecap="round"/></svg>
+              <div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Colours</h3>
+          <div class="swatches">
+            <div class="sw"><i style="background:#1d2125"></i><span>Graphite<small>#1D2125</small></span></div>
+            <div class="sw"><i style="background:#c6cbd1"></i><span>Platinum<small>#C6CBD1</small></span></div>
+            <div class="sw"><i style="background:#1e50e6"></i><span>Cobalt<small>#1E50E6</small></span></div>
+            <div class="sw"><i style="background:#fff"></i><span>White<small>#FFFFFF</small></span></div>
+          </div>
+        </div>
+        <div class="panel type">
+          <h3>Type: Archivo</h3>
+          <p class="big">Water damage, handled.</p>
+          <p>Archivo is a sturdy grotesque used on signage and equipment. One family for headings and text keeps it plain and confident.</p>
+        </div>
+      </div>
+
+      <div class="mock">
+        <div class="bar">
+          <div class="logo"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="6" fill="#1d2125"/><path d="M17 11h11a9 9 0 0 1 0 18h-5v12h-6z" fill="#fff"/><path d="M23 17v6h5a3 3 0 0 0 0-6z" fill="#1d2125"/><path d="M8 41c4-3 7-3 11 0s7 3 11 0 7-3 11 0" fill="none" stroke="#1e50e6" stroke-width="3.2" stroke-linecap="round"/></svg><div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div></div>
+          <nav><span>Services</span><span>Insurance</span><span>Service area</span></nav>
+          <a class="call" href="#graphite">(262) 945-7568</a>
+        </div>
+        <div class="hero">
+          <img src="img/water.webp" alt="Collapsed ceiling after a water leak" width="1600" height="900">
+          <div class="copy">
+            <h4>Water in the basement? We'll be there tonight.</h4>
+            <p>Water, fire, mold and storm damage cleanup in Kenosha, Racine, Milwaukee and Lake County, IL. A real person answers, 24/7.</p>
+            <a class="btn" href="#graphite">Call (262) 945-7568</a>
+          </div>
+        </div>
+        <div class="svc"><a href="#graphite">Water damage</a><a href="#graphite">Fire &amp; smoke</a><a href="#graphite">Mold</a><a href="#graphite">Storm</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- B -->
+<section class="dir b" id="red">
+  <div class="wrap">
+    <div class="head">
+      <h2>B. Response red</h2>
+      <p>Built like truck lettering: a red field, condensed type, and the phone number always in view. Reads "emergency service" from across the street.</p>
+    </div>
+    <div class="grid">
+      <div class="kit">
+        <div class="panel">
+          <h3>Logo</h3>
+          <div class="logos">
+            <div class="logo l1">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 25 26 7l21 18" fill="none" stroke="#c4251c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v23h28V22" fill="none" stroke="#141414" stroke-width="4" stroke-linejoin="round"/><path d="M26 23c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#c4251c"/></svg>
+              <div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div>
+            </div>
+            <div class="logo l2">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 25 26 7l21 18" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v23h28V22" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M26 23c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#fff"/></svg>
+              <div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Colours</h3>
+          <div class="swatches">
+            <div class="sw"><i style="background:#c4251c"></i><span>Response red<small>#C4251C</small></span></div>
+            <div class="sw"><i style="background:#141414"></i><span>Black<small>#141414</small></span></div>
+            <div class="sw"><i style="background:#f2efeb"></i><span>Drywall<small>#F2EFEB</small></span></div>
+            <div class="sw"><i style="background:#fff"></i><span>White<small>#FFFFFF</small></span></div>
+          </div>
+        </div>
+        <div class="panel type">
+          <h3>Type: Barlow Condensed + Barlow</h3>
+          <p class="big">On the way. 24/7.</p>
+          <p>Barlow takes after highway signs and vehicle lettering. The condensed weight fits big headlines on a phone; regular Barlow keeps body text easy to read.</p>
+        </div>
+      </div>
+
+      <div class="mock">
+        <div class="bar">
+          <div class="logo"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 25 26 7l21 18" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v23h28V22" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M26 23c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#fff"/></svg><div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div></div>
+          <nav><span>Services</span><span>Insurance</span><span>Service area</span></nav>
+          <a class="call" href="#red">(262) 945-7568</a>
+        </div>
+        <div class="hero">
+          <img src="img/storm.webp" alt="Tree uprooted beside a house after a storm" width="1280" height="720">
+          <div class="copy">
+            <h4>Call at 2 a.m. We'll pick up.</h4>
+            <p>Flooded basements, fire and smoke, mold and storm damage across Southeast Wisconsin and Northeast Illinois. IICRC certified, licensed and insured.</p>
+            <div><a class="btn" href="#red">Call (262) 945-7568</a></div>
+          </div>
+        </div>
+        <div class="svc"><a href="#red">Water damage</a><a href="#red">Fire &amp; smoke</a><a href="#red">Mold</a><a href="#red">Storm</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- C -->
+<section class="dir c" id="yellow">
+  <div class="wrap">
+    <div class="head">
+      <h2>C. Caution yellow</h2>
+      <p>Taken from wet-floor signs and job-site equipment. The boldest and most memorable of the three, and very easy to spot on a phone.</p>
+    </div>
+    <div class="grid">
+      <div class="kit">
+        <div class="panel">
+          <h3>Logo</h3>
+          <div class="logos">
+            <div class="logo l1">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="9" y="9" width="34" height="34" rx="3" transform="rotate(45 26 26)" fill="#ffcd00" stroke="#121212" stroke-width="3"/><path d="M26 14c-5 6-8 10-8 14a8 8 0 0 0 16 0c0-4-3-8-8-14z" fill="#121212"/></svg>
+              <div class="word"><b>Platinum</b><span>Restoration &amp; Remediation</span></div>
+            </div>
+            <div class="logo l2">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="9" y="9" width="34" height="34" rx="3" transform="rotate(45 26 26)" fill="#ffcd00"/><path d="M26 14c-5 6-8 10-8 14a8 8 0 0 0 16 0c0-4-3-8-8-14z" fill="#121212"/></svg>
+              <div class="word"><b>Platinum</b><span>Restoration &amp; Remediation</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Colours</h3>
+          <div class="swatches">
+            <div class="sw"><i style="background:#ffcd00"></i><span>Caution<small>#FFCD00</small></span></div>
+            <div class="sw"><i style="background:#121212"></i><span>Black<small>#121212</small></span></div>
+            <div class="sw"><i style="background:#fff"></i><span>White<small>#FFFFFF</small></span></div>
+            <div class="sw"><i style="background:#5b6168"></i><span>Concrete<small>#5B6168</small></span></div>
+          </div>
+        </div>
+        <div class="panel type">
+          <h3>Type: Work Sans</h3>
+          <p class="big">Stop the water first.</p>
+          <p>Work Sans is plain and friendly in heavy weights. It keeps a loud colour from feeling aggressive.</p>
+        </div>
+      </div>
+
+      <div class="mock">
+        <div class="bar">
+          <div class="logo"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="9" y="9" width="34" height="34" rx="3" transform="rotate(45 26 26)" fill="#ffcd00"/><path d="M26 14c-5 6-8 10-8 14a8 8 0 0 0 16 0c0-4-3-8-8-14z" fill="#121212"/></svg><div class="word"><b>Platinum</b><span>Restoration &amp; Remediation</span></div></div>
+          <nav><span>Services</span><span>Insurance</span><span>Service area</span></nav>
+          <a class="call" href="#yellow">(262) 945-7568</a>
+        </div>
+        <div class="hero">
+          <img src="img/hero.webp" alt="Restoration work site with ladder and equipment" width="1600" height="900">
+          <div class="copy">
+            <h4>Shut off the water. Then call us.</h4>
+            <p>We'll walk you through the next ten minutes on the phone, then get a crew to you. Kenosha, Racine, Milwaukee, Waukesha, Walworth, Lake and McHenry Counties.</p>
+            <a class="btn" href="#yellow">Call (262) 945-7568</a>
+          </div>
+        </div>
+        <div class="svc"><a href="#yellow">Water damage</a><a href="#yellow">Fire &amp; smoke</a><a href="#yellow">Mold</a><a href="#yellow">Storm</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- D -->
+<section class="dir d" id="navy">
+  <div class="wrap">
+    <div class="head">
+      <h2>D. Navy &amp; brick red</h2>
+      <span class="tag">Chosen</span>
+      <p>The original navy and red, kept because they look like a trustworthy restoration company. Adjusted so the site doesn't read as Restoration 1: a deeper, greener navy, a warmer brick red, and no light blue. Paired with the house-and-drop logo and Barlow type.</p>
+    </div>
+    <div class="grid">
+      <div class="kit">
+        <div class="panel">
+          <h3>Logo</h3>
+          <div class="logos">
+            <div class="logo l1"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 25 26 7l21 18" fill="none" stroke="#b8342a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v23h28V22" fill="none" stroke="#0f2c3a" stroke-width="4" stroke-linejoin="round"/><path d="M26 23c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#b8342a"/></svg><div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div></div>
+            <div class="logo l2"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 25 26 7l21 18" fill="none" stroke="#b8342a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v23h28V22" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M26 23c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#fff"/></svg><div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Colours</h3>
+          <div class="swatches">
+            <div class="sw"><i style="background:#0f2c3a"></i><span>Harbor navy<small>#0F2C3A</small></span></div>
+            <div class="sw"><i style="background:#b8342a"></i><span>Brick red<small>#B8342A</small></span></div>
+            <div class="sw"><i style="background:#fff"></i><span>White<small>#FFFFFF</small></span></div>
+            <div class="sw"><i style="background:#dde3e7"></i><span>Steel<small>#DDE3E7</small></span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Compared with the old site</h3>
+          <ul class="compare">
+            <li><i style="background:linear-gradient(90deg,#0e2235 50%,#d6322b 50%)"></i>Old site: blue-navy, bright red</li>
+            <li><i style="background:linear-gradient(90deg,#0f2c3a 50%,#b8342a 50%)"></i>New: greener navy, warmer brick red</li>
+          </ul>
+        </div>
+        <div class="panel type">
+          <h3>Type: Barlow Condensed + Barlow</h3>
+          <p class="big">We answer at 2 a.m.</p>
+          <p>Barlow takes after highway signs and vehicle lettering, so it suits a company people first meet on a van. It replaces Inter, the most common AI-default font.</p>
+        </div>
+      </div>
+
+      <div class="mock">
+        <div class="bar">
+          <div class="logo"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M5 25 26 7l21 18" fill="none" stroke="#b8342a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v23h28V22" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M26 23c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#fff"/></svg><div class="word"><b>PLATINUM</b><span>Restoration &amp; Remediation</span></div></div>
+          <nav><span>Services</span><span>Insurance</span><span>Service area</span></nav>
+          <a class="call" href="#navy">(262) 945-7568</a>
+        </div>
+        <div class="hero">
+          <img src="img/water.webp" alt="Collapsed ceiling after a water leak" width="1600" height="900">
+          <div class="copy">
+            <h4>Water in the basement? We'll be there tonight.</h4>
+            <p>Water, fire, mold and storm damage cleanup in Kenosha, Racine, Milwaukee and Lake County, IL. IICRC certified, licensed and insured.</p>
+            <a class="btn" href="#navy">Call (262) 945-7568</a>
+          </div>
+        </div>
+        <div class="svc"><a href="#navy">Water damage</a><a href="#navy">Fire &amp; smoke</a><a href="#navy">Mold</a><a href="#navy">Storm</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pick">
+  <div class="wrap">
+    <h2>What happens next</h2>
+    <p>Once one is picked, it becomes the site's look everywhere: header, buttons, page heroes, footer and favicon. The same logo and colours can go on the van, cards and the Google Business Profile so everything matches.</p>
+    <p>Photos are stock placeholders. Logos are first drafts and can be refined, or handed to a designer as a starting point.</p>
+  </div>
+</section>
+
+</body>
+</html>
