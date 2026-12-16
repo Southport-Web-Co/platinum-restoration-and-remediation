@@ -17,10 +17,12 @@ Anything else (years in business, specific IICRC certs, response times, equipmen
 
 ## Brand
 
-- Colours: Harbor navy `#0F2C3A`, brick red `#B8342A`, white, steel `#DDE3E7`. Red is for calls to action and the one thing that matters in a section. No other accent colours.
-- Type: Barlow Condensed (600/700) for headings, Barlow (400/500/600) for text. Never Inter, Roboto or Arial as the design font.
-- Logo: the house outline with a water drop + "PLATINUM" wordmark (`src/partials/logo.html`).
-- Shapes: 4px radius at most. Shadows only where something floats (dropdown, sticky call box).
+The original design (Dec 2026 decision: the user preferred it over the later rebrands).
+
+- Colours: navy `#0E2235` (and `#16314B`), red `#D6322B`, platinum `#D9DEE5`, ice `#EEF3F7`, white. Red is for calls to action and the one thing that matters in a section. No other accent colours.
+- Type: Outfit (600/700/800) for headings, Source Sans 3 (400/600/700) for text. Never Inter, Roboto or Arial as the design font.
+- Logo: the hexagon outline with a water drop + "PLATINUM" wordmark (inline in `src/layout.html`, also `src/favicon.svg`).
+- Shapes: 4px radius. Shadows only where something floats (dropdown, sticky call box, images in the insurance/tabs sections).
 
 ## Photos
 
@@ -37,22 +39,18 @@ Never use:
 - big-number + small-label stat strips
 - pills/chips, status dots, pulsing dots
 - coloured accent bars on cards
-- hover-lift on cards, fade-in-on-scroll, decorative animation
-- gradients of any kind, and text laid over photos (no dark overlay heroes)
-- outline ("ghost") buttons; use solid, bordered buttons
-- hidden navigation (hamburger menus); the nav row stays visible on every screen size
+- hover-lift on cards or buttons, image zoom on hover, fade-in-on-scroll, decorative animation
+- uppercase, letter-spaced button and heading text
+- centred section headings over a grey intro paragraph
 - grey body text; body text stays near-black, grey only for small print
 - "Read more" / "Learn more" links; link text says where it goes
 - more than one question headline per page
-- stock photos as backgrounds or decoration; use few photos, boxed, beside text
 - 01/02/03 markers (numbers only for a real sequence of steps)
 - the same centred eyebrow → heading → grey intro → grid pattern in every section
 
 Do instead:
-- header like a business card: logo left, phone number large as text on the right, nav row below
 - vary section layouts and lengths: text beside a photo, ruled lists, boxed asides, left-aligned headings
 - real proof over styling: owner name and photo, license and certificate numbers, real reviews (once Myles confirms)
-- see docs/DESIGN-AUDIT.md (Round 2) for the reasoning and sources
 - let what matters most be bigger (water damage leads; the other services follow)
 - plain text for credentials
 

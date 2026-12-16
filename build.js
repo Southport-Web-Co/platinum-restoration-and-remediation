@@ -102,7 +102,7 @@ function renderFaq(faqs, title) {
     )
     .join('\n');
   return `<section class="section faq" id="faq" aria-labelledby="faq-title">
-  <div class="container narrow">
+  <div class="container container--narrow">
     <h2 id="faq-title">${esc(title || 'Questions people ask us')}</h2>
     <div class="faq__list">
 ${items}
@@ -182,9 +182,8 @@ const BANNED_MARKUP = [
   ['class="chips', 'pills'],
   ['class="pulse', 'status dot'],
   ['class="trust', 'stat strip'],
-  ['btn--line', 'outline (ghost) button'],
-  ['btn--ghost', 'outline (ghost) button'],
-  ['nav-toggle', 'hidden hamburger navigation'],
+  ['card__icon', 'icon-in-a-circle cards'],
+  ['class="steps__num', 'numbered circles'],
   ['>Read more<', 'non-descriptive link text'],
   ['>Learn more<', 'non-descriptive link text'],
 ];
@@ -291,7 +290,6 @@ function build() {
   );
 
   const css = fs.readFileSync(path.join(SRC, 'css', 'styles.css'), 'utf8');
-  if (/gradient\(/.test(css)) lintErrors.push('  ✗ styles.css: gradient (no gradient overlays or gradient fills)');
   if (/font-family:[^;]*\b(Inter|Roboto|Arial)\b(?!\s*Narrow)/.test(css)) lintErrors.push('  ✗ styles.css: default AI font (Inter/Roboto/Arial)');
   if (lintErrors.length) {
     console.error(`\nBuild failed: ${lintErrors.length} pattern(s) that make the site look AI-generated (see CLAUDE.md):`);

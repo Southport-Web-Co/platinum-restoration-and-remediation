@@ -15,100 +15,132 @@
 }
 </script>
 
-<section class="intro-panel">
-  <div class="container intro-panel__grid">
-    <div>
-      <h1>Water damage cleanup for homes and businesses in Southeast Wisconsin</h1>
-      <p class="intro-panel__lead">We pump out the water, dry the building out properly and deal with what got ruined. We also clean up after fires, mold and storms, in Wisconsin and across the line in Lake and McHenry Counties, Illinois.</p>
-      <p>IICRC certified, licensed and insured. We work with all major insurance carriers.</p>
-      <div class="callbox">
-        <p>Call any time, day or night:</p>
-        <a class="callbox__num" href="tel:+12629457568">(262) 945-7568</a>
-        <small>If water is still coming in, call first. If it can wait a few hours, <a href="#contact">send us the details</a> and we'll call you back.</small>
+<section class="hero">
+  <img class="hero__bg" src="/img/hero.webp" alt="" width="1600" height="900" fetchpriority="high" decoding="async">
+  <div class="container hero__content">
+    <h1>Burst pipe or flooded basement? Call us any time.</h1>
+    <p class="hero__lead">We clean up and dry out water damage in homes and businesses across Southeast Wisconsin and Northeast Illinois, and we handle fire, mold and storm damage too. IICRC certified, licensed and insured, and we work with your insurance company.</p>
+    <div class="hero__actions">
+      <a href="tel:+12629457568" class="btn btn--red">Call (262) 945-7568</a>
+      <a href="#contact" class="btn btn--ghost">Send us the details</a>
+    </div>
+  </div>
+</section>
+
+<section class="helpbar" aria-label="Request help">
+  <div class="container">
+    <form class="helpbar__inner js-zip-form" action="#contact">
+      <p class="helpbar__title">Not sure we cover your town? Send us your ZIP.</p>
+      <label class="sr-only" for="zip">ZIP code</label>
+      <input id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="ZIP code" autocomplete="postal-code">
+      <button class="btn btn--red" type="submit">Continue</button>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <h2>Most of our calls are about water</h2>
+    <div class="svc">
+      <div class="svc__lead">
+        <img src="/img/water.webp" alt="Ceiling drywall collapsed by a leak from above" width="1600" height="900" loading="lazy" decoding="async">
+        <h3><a href="/water-damage-restoration/" class="text-link">Water damage cleanup</a></h3>
+        <p>Usually it's a basement: the sump pump stopped, a pipe froze and split, or the water heater gave out. Water keeps soaking into drywall, carpet pad and wood until it's pulled out and the air is dried, so the sooner it's dealt with, the less gets torn out. We pump out the water, use moisture meters to find where it went, and run drying equipment until the readings say it's dry.</p>
+        <ul>
+          <li>Flooded basements</li>
+          <li>Burst and frozen pipes</li>
+          <li>Sump pump failures</li>
+          <li>Water heater and appliance leaks</li>
+          <li>Toilet and drain overflows</li>
+          <li>Roof and ceiling leaks</li>
+        </ul>
+      </div>
+      <div>
+        <h3>We also clean up after fires, mold and storms</h3>
+        <ul class="svc__rest">
+          <li><img src="/img/fire.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><div><h3><a href="/fire-damage-restoration/">Fire and smoke damage</a></h3><p>Soot, smoke smell, and the water left behind after the fire is put out.</p></div></li>
+          <li><img src="/img/mold.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"><div><h3><a href="/mold-remediation/">Mold removal</a></h3><p>We find the moisture feeding it, close off the area, and take the mold out.</p></div></li>
+          <li><img src="/img/storm.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"><div><h3><a href="/storm-damage-restoration/">Storm damage</a></h3><p>Wind, hail and fallen trees, and the rain that gets in afterwards.</p></div></li>
+        </ul>
       </div>
     </div>
-    <img src="/img/water.webp" alt="Ceiling drywall collapsed by a leak from above" width="1600" height="900" fetchpriority="high" decoding="async">
   </div>
 </section>
 
-<section class="section">
-  <div class="container two-col">
-    <div>
-      <h2>Most of our calls are about water</h2>
-      <p>Usually it's a basement: the sump pump stopped, a pipe froze and split, or the water heater gave out. Sometimes it's a washing machine hose upstairs and the ceiling below. Either way, water keeps soaking into drywall, carpet pad and wood until it's pulled out and the air is dried, so the sooner it's dealt with, the less gets torn out.</p>
-      <p>We pull out standing water, use moisture meters to find where it went, and run fans and dehumidifiers until the readings show the walls and floors are dry. We'll tell you before we cut out anything.</p>
-      <p><a href="/water-damage-restoration/">How water damage cleanup works, start to finish</a></p>
+<section class="section section--tint" id="residential">
+  <div class="container">
+    <div class="tabs" role="tablist" aria-label="Property type">
+      <button class="tabs__btn is-active" role="tab" aria-selected="true" aria-controls="panel-res" id="tab-res">Homes</button>
+      <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="panel-com" id="tab-com" tabindex="-1">Businesses</button>
     </div>
-    <div class="box">
-      <h3>Water damage we handle</h3>
-      <ul>
-        <li>Flooded basements</li>
-        <li>Burst and frozen pipes</li>
-        <li>Sump pump failures</li>
-        <li>Water heater and appliance leaks</li>
-        <li>Toilet and drain overflows</li>
-        <li>Roof and ceiling leaks</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
-<section class="section section--steel">
-  <div class="container two-col">
-    <div>
-      <h2>We also clean up after fires, mold and storms</h2>
-      <ul class="services">
-        <li><a href="/fire-damage-restoration/">Fire and smoke damage</a><p>Soot, smoke smell, and the water left behind after the fire is put out.</p></li>
-        <li><a href="/mold-remediation/">Mold removal</a><p>We find the moisture feeding it, close off the area, and take the mold out.</p></li>
-        <li><a href="/storm-damage-restoration/">Storm damage</a><p>Wind, hail, fallen trees, and rain that got in through the roof or windows.</p></li>
-      </ul>
+    <div class="tabs__panel" role="tabpanel" id="panel-res" aria-labelledby="tab-res">
+      <img src="/img/residential.webp" alt="Kitchen protected with plastic sheeting during restoration work" width="1100" height="825" loading="lazy" decoding="async">
+      <div>
+        <h2>Most of our work is in people's houses</h2>
+        <p>Basements, kitchens, bathrooms and rental units. We'll tell you what has to come out, what can stay, and whether you can keep living there while it dries. If furniture or boxes need to be moved out of the way, we'll do that first so they don't get wetter.</p>
+        <a href="#contact" class="btn btn--red">Book a visit</a>
+      </div>
     </div>
-    <div>
-      <h3>Before we get there</h3>
-      <ol class="steps">
-        <li>If water is near outlets or the electrical panel, stay out of that area.</li>
-        <li>Shut off the main water valve if a pipe or appliance is leaking.</li>
-        <li>Take photos and video before anything gets moved. Your insurance company will ask for them.</li>
-        <li>Move rugs, electronics and paperwork somewhere dry.</li>
-      </ol>
-    </div>
-  </div>
-</section>
 
-<section class="section">
-  <div class="container two-col two-col--even">
-    <div>
-      <h2>Working with your insurance company</h2>
-      <p>We work with all major insurance carriers. From the first visit we take photos and moisture readings, so your adjuster can see what the damage looked like before it was cleaned up.</p>
-      <p>Call your insurance company to open a claim, but don't hold off on stopping the water until the adjuster comes. Most policies expect you to keep the damage from getting worse.</p>
-      <p><a href="/insurance-claims/">What to expect from the claim process</a></p>
-    </div>
-    <div>
-      <h2>Homes, rentals and businesses</h2>
-      <p>Most of our work is in houses. We also work in rental units, offices, shops and other commercial buildings, and for a business we'll plan the drying around your open hours where we can.</p>
-      <!-- MYLES: add 2-3 real reviews here (first name, town, from Google with permission). Never invent reviews. -->
+    <div class="tabs__panel" role="tabpanel" id="panel-com" aria-labelledby="tab-com" hidden>
+      <img src="/img/commercial.webp" alt="Commercial office hallway with glass doors" width="1100" height="825" loading="lazy" decoding="async">
+      <div>
+        <h2>Offices, shops and other commercial buildings</h2>
+        <p>For a business we plan the drying and cleanup around your open hours where we can, and keep your property manager or landlord in the loop. We record the damage and the work for your insurance claim as we go.</p>
+        <a href="#contact" class="btn btn--red">Talk to us about your building</a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- @include emergency-band -->
 
-<section class="section section--tight">
-  <div class="container">
-    <h2>Where we work</h2>
-    <p>We're based in Kenosha County. We cover Kenosha, Racine, Milwaukee, Waukesha and Walworth Counties in Wisconsin, and Lake and McHenry Counties in Illinois. If you're near the edge of that, call and ask. <a href="/service-area/">See the list of towns</a></p>
+<section class="section insurance" id="insurance">
+  <div class="container insurance__grid">
+    <div>
+      <h2>Filing an insurance claim</h2>
+      <p>We work with all major insurance carriers. From the first visit we take photos and moisture readings, so your adjuster can see what the damage looked like before it was cleaned up.</p>
+      <p>Call your insurance company to open a claim, but don't hold off on stopping the water until the adjuster comes. Most policies expect you to keep the damage from getting worse.</p>
+      <a href="/insurance-claims/" class="btn btn--navy">How the claim process works</a>
+    </div>
+    <img src="/img/insurance.webp" alt="Two people shaking hands" width="1000" height="800" loading="lazy" decoding="async">
   </div>
 </section>
 
+<section class="section section--tint" id="process">
+  <div class="container">
+    <h2>What happens after you call</h2>
+    <ol class="steps steps--plain">
+      <li>
+        <h3><span>1.</span>You tell us what happened</h3>
+        <p>Someone picks up, asks a few questions and tells you what to do in the meantime, like where to shut off the water.</p>
+      </li>
+      <li>
+        <h3><span>2.</span>We look at the damage</h3>
+        <p>We find the source, measure how far the water or smoke got, and explain what needs to come out and what can be saved.</p>
+      </li>
+      <li>
+        <h3><span>3.</span>We clean up and dry out</h3>
+        <p>We do the work, record it for your insurance company, and check moisture until everything is dry.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- @include area-summary -->
+
+<!-- MYLES: add 2-3 real reviews here (first name, town, from Google with permission). Never publish invented reviews. -->
+
 <!-- @faq -->
 
-<section class="section section--steel" id="contact">
-  <div class="container two-col two-col--even">
+<section class="section section--tint contact" id="contact">
+  <div class="container contact__grid">
     <div>
       <h2>Send us the details</h2>
-      <p>Fill this in for anything that can wait a few hours, like a musty smell or an old stain on the ceiling, and we'll call you back. If water is still coming in, call instead.</p>
-      <a href="tel:+12629457568" class="big-phone">(262) 945-7568</a>
-      <p class="soft">Answered 24 hours a day.</p>
+      <p>For anything that can wait a few hours, like a musty smell or an old stain on the ceiling, fill this in and we'll call you back. If water is still coming in, call instead.</p>
+      <a href="tel:+12629457568" class="contact__phone">(262) 945-7568</a>
+      <p class="contact__meta">Answered 24 hours a day<br>Southeast Wisconsin and Northeast Illinois</p>
     </div>
     <!-- @include contact-form -->
   </div>

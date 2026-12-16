@@ -7,7 +7,7 @@
 <meta name="description" content="{{description}}">
 {{canonical}}
 <meta name="robots" content="{{robots}}">
-<meta name="theme-color" content="#0f2c3a">
+<meta name="theme-color" content="#0e2235">
 <meta name="geo.region" content="US-WI">
 <meta name="geo.placename" content="Kenosha County, Wisconsin">
 
@@ -23,7 +23,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 {{preload}}
 <link rel="stylesheet" href="/css/styles.css">
 {{schema}}
@@ -31,23 +31,45 @@
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="header">
-  <div class="container header__top">
-    <a href="/" class="logo" aria-label="Platinum Restoration &amp; Remediation home"><!-- @include logo --></a>
-    <p class="header__phone"><span>24-hour emergency line</span><a href="tel:+12629457568">(262) 945-7568</a></p>
+<div class="topbar">
+  <div class="container topbar__inner">
+    <span>Answered 24 hours a day. IICRC certified, licensed and insured.</span>
+    <a href="tel:+12629457568" class="topbar__phone">Call (262) 945-7568</a>
   </div>
-  <nav class="nav" aria-label="Main">
-    <ul class="container">
-      <li><a href="/water-damage-restoration/" data-nav>Water damage</a></li>
-      <li><a href="/fire-damage-restoration/" data-nav>Fire and smoke</a></li>
-      <li><a href="/mold-remediation/" data-nav>Mold</a></li>
-      <li><a href="/storm-damage-restoration/" data-nav>Storm damage</a></li>
-      <li><a href="/insurance-claims/" data-nav>Insurance</a></li>
-      <li><a href="/service-area/" data-nav>Service area</a></li>
-      <li><a href="/about/" data-nav>About</a></li>
-      <li><a href="/contact/" data-nav>Contact</a></li>
-    </ul>
-  </nav>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo" aria-label="Platinum Restoration &amp; Remediation home">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 3 35 11v18L20 37 5 29V11z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 10c-4 5-7 8.5-7 12a7 7 0 0 0 14 0c0-3.5-3-7-7-12z" fill="currentColor"/></svg>
+      </span>
+      <span class="logo__text">
+        <strong>Platinum</strong>
+        <small>Restoration &amp; Remediation</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <div class="nav__group">
+        <button class="nav__parent" aria-expanded="false" aria-controls="nav-services">Services <span aria-hidden="true">&#9662;</span></button>
+        <ul class="nav__menu" id="nav-services">
+          <li><a href="/water-damage-restoration/" data-nav>Water damage</a></li>
+          <li><a href="/fire-damage-restoration/" data-nav>Fire and smoke damage</a></li>
+          <li><a href="/mold-remediation/" data-nav>Mold removal</a></li>
+          <li><a href="/storm-damage-restoration/" data-nav>Storm damage</a></li>
+        </ul>
+      </div>
+      <a href="/insurance-claims/" data-nav>Insurance claims</a>
+      <a href="/service-area/" data-nav>Service area</a>
+      <a href="/about/" data-nav>About</a>
+      <a href="/contact/" class="btn btn--red btn--sm">Request service</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
 {{breadcrumb}}
@@ -59,15 +81,16 @@
 <footer class="footer">
   <div class="container footer__grid">
     <div>
-      <a href="/" class="logo" aria-label="Platinum Restoration &amp; Remediation home"><!-- @include logo --></a>
-      <p>Water, fire, mold and storm damage cleanup for homes and businesses in Southeast Wisconsin and Northeast Illinois. IICRC certified, licensed and insured.</p>
+      <p class="footer__brand">Platinum Restoration &amp; Remediation</p>
+      <p>24/7 water, fire, mold and storm damage restoration for homes and businesses in Southeast Wisconsin and Northeast Illinois.</p>
+      <p class="footer__badges">IICRC certified, licensed and insured.</p>
     </div>
     <div>
       <p class="footer__title">Services</p>
       <ul>
         <li><a href="/water-damage-restoration/">Water damage</a></li>
         <li><a href="/fire-damage-restoration/">Fire and smoke damage</a></li>
-        <li><a href="/mold-remediation/">Mold</a></li>
+        <li><a href="/mold-remediation/">Mold removal</a></li>
         <li><a href="/storm-damage-restoration/">Storm damage</a></li>
         <li><a href="/insurance-claims/">Insurance claims</a></li>
       </ul>
@@ -82,11 +105,11 @@
       </ul>
     </div>
     <div>
-      <p class="footer__title">Call any time</p>
+      <p class="footer__title">Contact</p>
       <ul>
         <li><a href="tel:+12629457568">(262) 945-7568</a></li>
         <li>Answered 24 hours a day</li>
-        <li><a href="/contact/">Send a request</a></li>
+        <li><a href="/contact/">Request service</a></li>
         <li><a href="/about/">About us</a></li>
       </ul>
     </div>
@@ -95,6 +118,8 @@
     <p>&copy; <span id="year">2026</span> Platinum Restoration &amp; Remediation, Kenosha County, Wisconsin</p>
   </div>
 </footer>
+
+<a href="tel:+12629457568" class="callbar">Call (262) 945-7568, answered 24/7</a>
 
 <script src="/js/script.js" defer></script>
 </body>
