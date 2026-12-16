@@ -47,6 +47,7 @@ Never use:
 - more than one question headline per page
 - 01/02/03 markers (numbers only for a real sequence of steps)
 - the same centred eyebrow → heading → grey intro → grid pattern in every section
+- an intro sentence under a section heading that only restates the heading; if it says nothing the section doesn't, cut it
 
 Do instead:
 - vary section layouts and lengths: text beside a photo, ruled lists, boxed asides, left-aligned headings

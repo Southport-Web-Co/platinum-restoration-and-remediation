@@ -109,7 +109,6 @@ p { margin: 0 0 1em; }
 .section--tint { background: var(--ice); }
 .section--navy { background: var(--navy); color: var(--platinum); }
 .section__head { max-width: 680px; margin: 0 0 2rem; }
-.section__head p:last-child { color: var(--muted); }
 .section__head--light h2 { color: var(--white); }
 
 /* ---------- Service cards ---------- */
@@ -490,8 +489,7 @@ a.card:hover .card__link { color: var(--red); }
 
 /* Heading on the left, content on the right */
 .side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
-.side__head h2 { margin-bottom: .5em; }
-.side__head p { color: var(--muted); max-width: 38ch; }
+.side__head h2 { margin-bottom: 0; }
 .side__body > p { font-size: 1.08rem; }
 .side__body .cols { columns: 2; column-gap: 2rem; padding-left: 1.1rem; margin: 0 0 1.5rem; }
 .side__body .cols li { margin-bottom: .35rem; break-inside: avoid; }
